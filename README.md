@@ -1,8 +1,13 @@
 # WORLD / BRIEF
 
-**THURSDAY 3 DECEMBER 2026** · Local version two for [Make.fun’s one-image world-news bounty](https://make.fun/bounty/news-image-20261203).
+[![Make.fun bounty](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![Make.fun rank](https://make.fun/badge/news-image-20261203/A7mdMe/newsroom-entry-v2/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard)
+[![Make.fun reward](https://make.fun/badge/news-image-20261203/A7mdMe/newsroom-entry-v2/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
-`entry.png` is the finished 1024 × 1024 page. The three leads and ten dispatches have separate original drawings; their numbers match the map. The six shorter items at the foot of the page are not numbered. This is a local draft, not a published or submitted entry.
+
+**THURSDAY 3 DECEMBER 2026** · Version two for [Make.fun’s one-image world-news bounty](https://make.fun/bounty/news-image-20261203).
+
+`entry.png` is the finished 1024 × 1024 page. The three leads and ten dispatches have separate original drawings; their numbers match the map. The six shorter items at the foot of the page are not numbered.
 
 ## Story desk and map key
 
@@ -53,4 +58,4 @@ node check.mjs
 
 `proof.mjs` renders the original page to an SVG, captures it at 2× with Chromium, downsamples to 1024 × 1024 with Lanczos3, then creates `.work/preview-300.png` from `entry.png`. It writes the measured text bounds and scene count to `.work/layout.json`. `check.mjs` verifies the PNG signatures, dimensions, chunk checksums, decompressed scanlines, size cap and preview pixels. It runs the entrypoint in two separate output directories and compares both outputs byte for byte with the entry. All working files are ignored by Git.
 
-The two image sizes were also reviewed against the [bounty criteria](https://make.fun/bounty/news-image-20261203): explicit date, specific news, range, faithful qualifications and small-size readability. At 300 pixels the date, lead headlines and support headlines carry the page; the full-size image is for reading all decks and the six briefs. No judging score exists for this draft.
+The two image sizes were also reviewed against the [bounty criteria](https://make.fun/bounty/news-image-20261203): explicit date, specific news, range, faithful qualifications and small-size readability. At 300 pixels the date, lead headlines and support headlines carry the page; the full-size image is for reading all decks and the six briefs.
